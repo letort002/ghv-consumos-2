@@ -1,0 +1,189 @@
+{
+  "updated": "2026-05-22",
+  "fecha_desde": "2026-05-01",
+  "fecha_hasta": "2026-05-21",
+  "total_gasto": 360439.59,
+  "total_filas": 5152,
+  "por_finca": {
+    "Bodega CM": {
+      "total": 52236.81,
+      "htas": 7.12,
+      "costo_x_hta": 7336.63,
+      "filas": 1068
+    },
+    "Bodega FM": {
+      "total": 69468.4,
+      "htas": 14.95,
+      "costo_x_hta": 4646.72,
+      "filas": 1211
+    },
+    "Bodega HV": {
+      "total": 147761.75,
+      "htas": 19.62,
+      "costo_x_hta": 7531.18,
+      "filas": 1674
+    },
+    "Bodega JG": {
+      "total": 90972.63,
+      "htas": 13.72,
+      "costo_x_hta": 6630.66,
+      "filas": 1199
+    }
+  },
+  "por_categoria": [
+    {
+      "categoria": "MATERIAL DE EMPAQUE",
+      "total": 108483.65,
+      "pct": 30.1
+    },
+    {
+      "categoria": "ABONOS Y FERTILIZANTES",
+      "total": 107942.88,
+      "pct": 29.9
+    },
+    {
+      "categoria": "FUNGICIDAS",
+      "total": 51634.36,
+      "pct": 14.3
+    },
+    {
+      "categoria": "PLASTICOS INVERNADEROS",
+      "total": 21596.88,
+      "pct": 6.0
+    },
+    {
+      "categoria": "PESTICIDAS  E INSECTICIDAS",
+      "total": 13997.56,
+      "pct": 3.9
+    },
+    {
+      "categoria": "MATERIALES FLORES TINTURADAS",
+      "total": 13355.42,
+      "pct": 3.7
+    },
+    {
+      "categoria": "OTROS INSUMOS Y MATERIALES",
+      "total": 12887.79,
+      "pct": 3.6
+    },
+    {
+      "categoria": "REPUESTOS Y ACCESORIOS",
+      "total": 12430.8,
+      "pct": 3.4
+    },
+    {
+      "categoria": "MATERIAL BIOLOGICO",
+      "total": 10308.6,
+      "pct": 2.9
+    },
+    {
+      "categoria": "ROPA DE TRAB. E IMPLEMENTOS DE SEG",
+      "total": 6410.38,
+      "pct": 1.8
+    },
+    {
+      "categoria": "SUMINISTROS DE OFICINA",
+      "total": 651.91,
+      "pct": 0.2
+    },
+    {
+      "categoria": "HERRAMIENTAS AGRICOLAS",
+      "total": 651.78,
+      "pct": 0.2
+    },
+    {
+      "categoria": "PRODUCTOS PARA LA VENTA CAFÉ",
+      "total": 80.1,
+      "pct": 0.0
+    },
+    {
+      "categoria": "PRODUCTOS PARA LA VENTA CAFE",
+      "total": 7.48,
+      "pct": 0.0
+    }
+  ],
+  "por_mes": {
+    "mayo": {
+      "total": 360439.59,
+      "por_finca": {
+        "Bodega CM": {
+          "total": 52236.81,
+          "costo_x_hta": 7336.63
+        },
+        "Bodega FM": {
+          "total": 69468.4,
+          "costo_x_hta": 4646.72
+        },
+        "Bodega HV": {
+          "total": 147761.75,
+          "costo_x_hta": 7531.18
+        },
+        "Bodega JG": {
+          "total": 90972.63,
+          "costo_x_hta": 6630.66
+        }
+      },
+      "por_categoria": [
+        {
+          "categoria": "MATERIAL DE EMPAQUE",
+          "total": 108483.65
+        },
+        {
+          "categoria": "ABONOS Y FERTILIZANTES",
+          "total": 107942.88
+        },
+        {
+          "categoria": "FUNGICIDAS",
+          "total": 51634.36
+        },
+        {
+          "categoria": "PLASTICOS INVERNADEROS",
+          "total": 21596.88
+        },
+        {
+          "categoria": "PESTICIDAS  E INSECTICIDAS",
+          "total": 13997.56
+        },
+        {
+          "categoria": "MATERIALES FLORES TINTURADAS",
+          "total": 13355.42
+        },
+        {
+          "categoria": "OTROS INSUMOS Y MATERIALES",
+          "total": 12887.79
+        },
+        {
+          "categoria": "REPUESTOS Y ACCESORIOS",
+          "total": 12430.8
+        },
+        {
+          "categoria": "MATERIAL BIOLOGICO",
+          "total": 10308.6
+        },
+        {
+          "categoria": "ROPA DE TRAB. E IMPLEMENTOS DE SEG",
+          "total": 6410.38
+        },
+        {
+          "categoria": "SUMINISTROS DE OFICINA",
+          "total": 651.91
+        },
+        {
+          "categoria": "HERRAMIENTAS AGRICOLAS",
+          "total": 651.78
+        },
+        {
+          "categoria": "PRODUCTOS PARA LA VENTA CAFÉ",
+          "total": 80.1
+        },
+        {
+          "categoria": "PRODUCTOS PARA LA VENTA CAFE",
+          "total": 7.48
+        }
+      ]
+    }
+  },
+  "meses_disponibles": [
+    "mayo"
+  ]
+}
